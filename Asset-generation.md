@@ -16,15 +16,15 @@ This step is required to use Chivalry assets like Textures and Meshes in your cu
 
 Drag and drop these folders from the UEAssetToolkit-Fixes **FBX-Only** branch into the plugins folder of the ArgonSDK Unreal project directory
 
-![Asset generator install location](https://github.com/Chiv2-Community/ArgonSDK/blob/master/docs-assets/assetGen/assetGenPluginsMove-annotated.png?raw=true)
+![Asset generator install location](https://raw.githubusercontent.com/Chiv2-Community/ArgonSDK/refs/heads/main/docs-assets/assetGen/assetGenPluginsMove-annotated.png?raw=true)
 
 Open unreal engine, and browse to the location of your cloned ArgonSDK. Open the .uproject in that directory.
 
-![opening the ArgonSDK project in Unreal](https://github.com/Chiv2-Community/ArgonSDK/blob/master/docs-assets/assetGen/open_sdk_proj-annotated.png?raw=true)
+![opening the ArgonSDK project in Unreal](https://raw.githubusercontent.com/Chiv2-Community/ArgonSDK/refs/heads/main/docs-assets/assetGen/open_sdk_proj-annotated.png?raw=true)
 
 You will get a popup asking if you want to rebuild several modules (including the asset generator). Click yes and wait for them to build. You may need Visual Studio and it's toolchains installed to do this.
 
-![Rebuild-popup](https://github.com/Chiv2-Community/ArgonSDK/blob/master/docs-assets/assetGen/rebuild-models-annotated.png?raw=true)
+![Rebuild-popup](https://raw.githubusercontent.com/Chiv2-Community/ArgonSDK/refs/heads/main/docs-assets/assetGen/rebuild-models-annotated.png?raw=true)
 
 ## Using the Asset Generator
 
@@ -32,18 +32,18 @@ You will get a popup asking if you want to rebuild several modules (including th
 
 Open the asset generator tool here.
 
-![Location of the asset generator tool in Window > Developer Tools > Asset Generator](https://github.com/Chiv2-Community/ArgonSDK/blob/master/docs-assets/assetGen/asset-generator-location.png?raw=true)
+![Location of the asset generator tool in Window > Developer Tools > Asset Generator](https://raw.githubusercontent.com/Chiv2-Community/ArgonSDK/refs/heads/main/docs-assets/assetGen/asset-generator-location.png?raw=true)
 
 The asset generator window looks like this:
 
-![Asset generator tool window](https://github.com/Chiv2-Community/ArgonSDK/blob/master/docs-assets/assetGen/asset-gen.png?raw=true)
+![Asset generator tool window](https://raw.githubusercontent.com/Chiv2-Community/ArgonSDK/refs/heads/main/docs-assets/assetGen/asset-gen.png?raw=true)
 
 1. Set ***Dump Root Folder Path*** to wherever you put your CAS_output folder.
 2. Set ***Assets To Generate Per Tick*** to 32 (the max). If performance is an issue or it's too strenuous on your computer, you can reduce this value.
 3. Ensure that ALL asset types are selected in the ***Asset Type Filter*** section.
 4. Select the paths you want to generate assets from.
 
-![Asset generation example](https://github.com/Chiv2-Community/ArgonSDK/blob/master/docs-assets/assetGen/during-generation.png?raw=true)
+![Asset generation example](https://raw.githubusercontent.com/Chiv2-Community/ArgonSDK/refs/heads/main/docs-assets/assetGen/during-generation.png?raw=true)
 
 >**IMPORTANT:** You should do this asset generation in batches. Check a few directories for generation, generate those, and then generate the next few directories. Keep an eye on your memory usage, and whenever you feel you don't have enough memory to do the next batch, restart the editor to free up some. 
 
@@ -98,7 +98,7 @@ ArgonSDK\Content
 ```
 You will also be able to drag in-game assets into your maps, see them in the editor, and have them work when you load your map in-game
 
-![Alt text](https://github.com/Chiv2-Community/ArgonSDK/blob/master/docs-assets/assetGen/Assets-in-editor.png?raw=true)
+![Alt text](https://raw.githubusercontent.com/Chiv2-Community/ArgonSDK/refs/heads/main/docs-assets/assetGen/Assets-in-editor.png?raw=true)
 
 ## Extra generated assets
 
@@ -108,4 +108,4 @@ Any asset types that were visible in the CAS tool in the **serializing unpaked a
 
 Unreal will automatically cook these extracted assets when you cook your maps. This will take ***FOREVER*** with zero benefit to you. (Chivalry already has them in it's pak!) Mark these extracted directories as "never cook." That way, Unreal Engine will only leave the references to these assets in the map so they will be loaded from Chivalry's pak when needed.
 
-![cook settings location](https://github.com/Chiv2-Community/ArgonSDK/blob/master/docs-assets/NeverCook.png?raw=true)
+![cook settings location](https://raw.githubusercontent.com/Chiv2-Community/ArgonSDK/refs/heads/main/docs-assets/NeverCook.png?raw=true)
