@@ -10,7 +10,7 @@ Create pak files to distribute your mod / map.
 
 Cook your mod as you normally would for loose files
 
-![how to cook in unreal editor](docs-assets/modPak/cooking.png)
+![how to cook in unreal editor](https://raw.githubusercontent.com/Chiv2-Community/ArgonSDK/refs/heads/main/docs-assets/modPak/cooking.png)
 
 ## Step 2: paking
 
@@ -40,7 +40,7 @@ You do not need to copy over any unpaked->serialized->generated game files used 
 
 In windows file explorer, drag and drop the `<your mod>` folder onto the `UnrealPak-With-Compression.bat` file to create a `<yourmod>.pak` file in that directory. You can do the same with `UnrealPak-Without-Compression.bat` if you don't want your files compressed
 
-![dragging folder onto batch file](docs-assets/modPak/paking.gif)
+![dragging folder onto batch file](https://raw.githubusercontent.com/Chiv2-Community/ArgonSDK/refs/heads/main/docs-assets/modPak/paking.gif)
 
 ## Step 3: Installation
 
