@@ -16,7 +16,7 @@ Preparing files for Asset Generation. Results in raw asset files editable in Unr
 ## CAS Setup
 Start CAS, populate the paths and select the correct UE version (4.25)
 
-![CAS screenshot](docs-assets/serialize/serializer-mm.png)
+![CAS screenshot](https://raw.githubusercontent.com/Chiv2-Community/ArgonSDK/refs/heads/main/docs-assets/serialize/serializer-mm.png)
 More info: [Understanding the GUI](https://github.com/LongerWarrior/UEAssetToolkitGenerator/wiki/Understanding-the-GUI)
 
 On the **Serialization Settings** tab, skip serializing all asset types except for:
@@ -25,7 +25,7 @@ On the **Serialization Settings** tab, skip serializing all asset types except f
 * FontFace
 * StaticMesh
 
-![Serialization Settings](docs-assets/serialize/Serialize-tab2.png)
+![Serialization Settings](https://raw.githubusercontent.com/Chiv2-Community/ArgonSDK/refs/heads/main/docs-assets/serialize/Serialize-tab2.png)
 
 >Important! On the main menu, save your current profile somewhere. This program will crash ***a lot*** during this process. Saving your profile and keeping **Auto Load Profile on Launch** checked will make those crashes less painful.
 
@@ -42,7 +42,7 @@ It can take approx 2 hours.
 
 This program crashes a lot. It will be serializing, and then just close. When this happens, compare your `CAS_Output` folder structure to the folder structure shown on the right-side of the CAS tool. You will find that the folder structure is created up to a certain point. CAS serialized directories in the order shown on the right side, top-down with each directory and it's subdirectories being fully completed before the next one down is started. 
 
-![strcuture comparison](docs-assets/serialize/Serialize-crash-compare.png)
+![strcuture comparison](https://raw.githubusercontent.com/Chiv2-Community/ArgonSDK/refs/heads/main/docs-assets/serialize/Serialize-crash-compare.png)
 
 Files in a directory are serialized before the subdirectories are. For example, the files in `Rabbit01` will be serialized before any files that might be in `Rabbit01\Animation`. From this, we can infer which file the CAS serializer crashed on. The crashing file may be the one that is present on disk, or it may be the one immediately after in the list.
 
