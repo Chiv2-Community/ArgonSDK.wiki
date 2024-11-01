@@ -5,8 +5,14 @@
   - [TBL-code-only-docs](#tbl-code-only-docs)
 
 ## Overview
+An Unreal Engine (4.25) project that mimics the original Chivalry 2 development project.
 
-This is a "pre-release" version containing only (TBL) Source code.
+Following asset types are not included and need to be extracted by user:
+> extraction of these assets is not required for pure Blueprint mods
+- Texture2D
+- Font
+- FontFace
+- StaticMesh
 
 Join [Chiv2 Unchained Discord](https://discord.gg/chiv2unchained) to be notified when additional content and docs/guides are released.
 
@@ -27,6 +33,6 @@ _Install Obsidian and open the folder as vault. Hint: Enable "Show existing file
 
 ## ArgonSDK-FieldGuide
 This repository contains some basic modding tutorials specific for Chiv2.
-[Modding process overview](https://knutschbert.github.io/ArgonSDK-FieldGuide/Introduction/)
-[Tutorial: Create a FFFA Map](https://knutschbert.github.io/ArgonSDK-FieldGuide/Tutorials/T2%20Create%20a%20Free-For-All%20Map%20%28FFA%29/)
-[Tutorial: Create a Blueprint Mod](https://knutschbert.github.io/ArgonSDK-FieldGuide/Tutorials/T3%20Create%20your%20first%20Blueprint%20Mod/)
+* [Modding process overview](https://knutschbert.github.io/ArgonSDK-FieldGuide/Introduction/)
+* [Tutorial: Create a FFFA Map](https://knutschbert.github.io/ArgonSDK-FieldGuide/Tutorials/T2%20Create%20a%20Free-For-All%20Map%20%28FFA%29/)
+* [Tutorial: Create a Blueprint Mod](https://knutschbert.github.io/ArgonSDK-FieldGuide/Tutorials/T3%20Create%20your%20first%20Blueprint%20Mod/)
