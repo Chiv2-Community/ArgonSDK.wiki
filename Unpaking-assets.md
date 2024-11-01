@@ -18,7 +18,7 @@ You will need to find your actual UE installation location and fill it in.
 ## UnPAKing the game
 We can use the UnPak tool provided with Unreal Engine. This project include a wrapper for it. Make a folder where you want the files to be unpaked to, and drag the `chiv2unpak.bat` file into it. Then, drag your Chivalry 2 root folder onto the batch file.
 
-![gif showing drag to bat file](docs-assets/unpak/unpak.gif)
+![gif showing drag to bat file](../blob/master/docs-assets/unpak/unpak.gif)
 
 The extraction process takes only a couple of minutes (on SSD). It will generate a filelist under ‘lista.txt’ and extract the data. You should see newly created _Engine_ and _TBL_ folders.
 
