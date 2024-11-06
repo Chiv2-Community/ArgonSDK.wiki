@@ -1,3 +1,4 @@
+This is the old process. See [FieldGuide: Tutorial 3](https://knutschbert.github.io/ArgonSDK-FieldGuide/Tutorials/T3%20Create%20your%20first%20Blueprint%20Mod/#option-a1-cook-and-package-in-ue4-editor) for updated instructions
 Create pak files to distribute your mod / map.
 
 ## prerequisites
